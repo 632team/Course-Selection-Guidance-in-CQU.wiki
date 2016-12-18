@@ -1,5 +1,5 @@
 1. 首先网页上fork
-2. 然后`git clone git@github.com:632team/Course-Selection-Guidance-in-CQU`
+2. 然后`git clone git@github.com:你的用户名/Course-Selection-Guidance-in-CQU`
 3. 修改文件
 4. `git diff`查看修改是否正确进行
 5. 全部确认完毕后提交到本地仓库。`git add -A` 和 `git commit -m '关于这次提交的大致信息'`
