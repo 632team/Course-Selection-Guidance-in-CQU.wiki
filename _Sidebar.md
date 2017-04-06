@@ -1,4 +1,4 @@
 - [Home](home)
 - [为什么有这个项目](为什么有这个项目)
 - 帮助
-  - [简单PR(Pull Request)流程](简单PR(PullRequest)流程)
+  - [简单PR(Pull Request)流程](简单PR(Pull-Request)流程)
